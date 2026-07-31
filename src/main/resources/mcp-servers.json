@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "your_github_token_here",
+        "GITHUB_HOST": "https://github.com"
+      }
+    },
+    "spring-ai-mcp": {
+      "command": "C:\\Program Files\\Java\\jdk-25.0.2\\bin\\java.exe",
+      "args": [
+        "-jar",
+        "c:\\Users\\tejag\\Downloads\\ollama\\ollama\\target\\ollama-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
